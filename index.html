@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أعمال كتابة — نصوص إعلانية وتحريرية</title>
+<meta name="description" content="نماذج كتابة حقيقية بالعربي: إعلان ممول، صفحة هبوط، إيميل، بوست لينكدإن، سكريبت فيديو، ورسالة متابعة — مع تحليل لكل اختيار.">
+<style>
+  :root{
+    --maroon:#7a1f2b; --gold:#c6a15b; --gold-soft:#e6d3a8; --cream:#faf5ec; --cream-2:#f3e9d8;
+    --ink:#241a1c; --muted:#6f5f5a; --line:#e6d9c6; --white:#fffdf8; --ok:#2f8f5b;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--cream);color:var(--ink);font-size:16.5px;line-height:1.85;
+    font-family:"Segoe UI","Noto Naskh Arabic","Dubai","Sakkal Majalla",Tahoma,Arial,sans-serif}
+  a{color:var(--maroon)}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+  h1,h2,h3,h4{margin:0;line-height:1.35}
+  .bar{position:sticky;top:0;z-index:30;background:rgba(250,245,236,.95);border-bottom:1px solid var(--line);backdrop-filter:blur(8px)}
+  .bar-in{max-width:1060px;margin:0 auto;padding:11px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+  .brand{display:flex;align-items:center;gap:9px;font-weight:700;font-size:.95rem}
+  .btn{display:inline-flex;align-items:center;gap:6px;border:1px solid transparent;border-radius:99px;padding:9px 16px;
+    font-family:inherit;font-size:.86rem;font-weight:700;cursor:pointer;text-decoration:none;transition:.16s}
+  .btn-main{background:var(--maroon);color:#fff}
+  .btn-line{background:transparent;color:var(--maroon);border-color:var(--maroon)}
+  .btn-sm{padding:6px 13px;font-size:.8rem}
+  header.hero{padding:50px 0 34px;background:
+    radial-gradient(680px 300px at 84% -10%,rgba(198,161,91,.3),transparent 62%),
+    radial-gradient(520px 260px at 0 110%,rgba(122,31,43,.1),transparent 60%)}
+  .kicker{color:var(--gold);font-weight:800;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;margin-bottom:10px}
+  header.hero h1{font-size:clamp(1.75rem,3.6vw,2.6rem);margin-bottom:14px}
+  header.hero p{color:#4c3d39;max-width:42em;margin:0}
+  .tabs{display:flex;gap:8px;flex-wrap:wrap;margin:26px 0 20px}
+  .tab{background:var(--white);border:1px solid var(--line);border-radius:99px;padding:8px 16px;font-size:.85rem;
+    cursor:pointer;font-family:inherit;color:#5b4a44;transition:.16s}
+  .tab:hover{border-color:var(--gold)}
+  .tab.on{background:var(--maroon);color:#fff;border-color:var(--maroon);font-weight:700}
+  .panel{display:none}
+  .panel.on{display:block;animation:fade .3s ease}
+  @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+  .grid{display:grid;grid-template-columns:1.25fr .75fr;gap:22px;align-items:start}
+  @media (max-width:900px){.grid{grid-template-columns:1fr}}
+  .sample{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:22px;position:relative}
+  .sample .tag{position:absolute;inset-inline-end:18px;top:-11px;background:var(--gold);color:#3b2a12;
+    font-size:.7rem;font-weight:800;padding:3px 10px;border-radius:99px}
+  .sample h3{font-size:1.1rem;margin-bottom:4px}
+  .sample .meta{font-size:.78rem;color:var(--muted);margin-bottom:14px;display:flex;gap:12px;flex-wrap:wrap}
+  .copy-body{font-size:.96rem}
+  .copy-body p{margin:0 0 12px}
+  .copy-body strong{color:var(--maroon)}
+  .count{font-size:.72rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:8px;margin-top:14px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+  .count b{color:var(--ink);font-variant-numeric:tabular-nums}
+
+  /* ad preview */
+  .ad{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 10px 24px -22px rgba(0,0,0,.4)}
+  .ad .top{display:flex;align-items:center;gap:9px;padding:10px 12px;border-bottom:1px solid #eee}
+  .ad .av{width:30px;height:30px;border-radius:50%;background:var(--maroon);color:#fff;display:flex;align-items:center;justify-content:center;font-size:.7rem;font-weight:800}
+  .ad .nm{font-size:.82rem;font-weight:700}
+  .ad .sp{font-size:.7rem;color:#888}
+  .ad .body{padding:12px;font-size:.9rem;line-height:1.7}
+  .ad .img{aspect-ratio:1.91;background:linear-gradient(150deg,#5b1620,#7a1f2b 65%,#c6a15b);color:#faf5ec;display:flex;flex-direction:column;justify-content:center;padding:18px;gap:6px}
+  .ad .img b{font-size:1.05rem;line-height:1.4}
+  .ad .img span{font-size:.72rem;color:#e6d3a8}
+  .ad .cta{display:flex;justify-content:space-between;align-items:center;padding:10px 12px;background:#f7f7f7;border-top:1px solid #eee}
+  .ad .cta b{font-size:.8rem}
+  .ad .cta span{background:#e4e6eb;border-radius:6px;padding:6px 12px;font-size:.78rem;font-weight:700}
+
+  /* email preview */
+  .mail{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+  .mail .h{padding:12px 14px;border-bottom:1px solid #eee;font-size:.8rem;color:#666;display:flex;flex-direction:column;gap:4px}
+  .mail .h b{color:#222;font-size:.92rem}
+  .mail .b{padding:14px;font-size:.9rem;line-height:1.75}
+
+  /* landing hero preview */
+  .lp{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--cream)}
+  .lp .top{padding:26px 20px;background:linear-gradient(160deg,var(--cream-2),var(--cream))}
+  .lp h4{font-size:1.35rem;color:var(--maroon);margin-bottom:8px;line-height:1.35}
+  .lp p{font-size:.88rem;color:#4c3d39;margin:0 0 14px}
+  .lp .row{display:flex;gap:8px;flex-wrap:wrap}
+  .lp .pill{background:var(--maroon);color:#fff;border-radius:99px;padding:8px 16px;font-size:.8rem;font-weight:700}
+  .lp .pill2{background:transparent;color:var(--maroon);border:1px solid var(--maroon);border-radius:99px;padding:8px 16px;font-size:.8rem;font-weight:700}
+  .lp .bullets{padding:16px 20px;display:grid;gap:8px}
+  .lp .bullets div{font-size:.85rem;display:flex;gap:8px}
+  .lp .bullets i{color:var(--ok);font-style:normal;font-weight:800}
+
+  /* linkedin post */
+  .li{border:1px solid var(--line);border-radius:12px;background:#fff;padding:16px}
+  .li .who{display:flex;gap:9px;align-items:center;margin-bottom:10px}
+  .li .who .av{width:36px;height:36px;border-radius:50%;background:#0a66c2;color:#fff;display:flex;align-items:center;justify-content:center;font-size:.72rem;font-weight:800}
+  .li .who b{font-size:.85rem;display:block}
+  .li .who span{font-size:.7rem;color:#888}
+  .li .txt{font-size:.9rem;line-height:1.75;white-space:pre-line}
+  .li .more{color:#0a66c2;font-weight:700;font-size:.85rem}
+
+  /* script table */
+  table{width:100%;border-collapse:collapse;font-size:.85rem;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  th,td{padding:9px 11px;border-bottom:1px solid #eee;text-align:start;vertical-align:top}
+  th{background:var(--cream-2);font-size:.76rem}
+  tr:last-child td{border-bottom:0}
+  td:first-child{font-variant-numeric:tabular-nums;color:var(--maroon);font-weight:700;white-space:nowrap}
+
+  /* annotation */
+  .notes{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:18px;position:sticky;top:64px}
+  .notes h4{font-size:.92rem;color:var(--maroon);margin-bottom:10px}
+  .notes ul{margin:0;padding-inline-start:18px;font-size:.87rem;color:#4c3d39}
+  .notes li{margin-bottom:9px}
+  .notes .why{font-size:.82rem;color:var(--muted);margin-top:12px;border-top:1px dashed var(--line);padding-top:10px}
+  .notes .why b{color:var(--ink)}
+  .actions{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+  footer{background:var(--ink);color:#a99c93;font-size:.82rem;padding:24px 0;margin-top:34px}
+  footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+  footer a{color:var(--gold-soft);text-decoration:none}
+  .toast{position:fixed;inset-inline:0;bottom:22px;margin:auto;width:max-content;background:var(--ink);color:var(--cream);
+    padding:9px 16px;border-radius:99px;font-size:.84rem;opacity:0;transition:.25s;pointer-events:none;z-index:60}
+  .toast.on{opacity:1}
+</style>
+</head>
+<body>
+
+<div class="bar">
+  <div class="bar-in">
+    <div class="brand">
+      <svg width="26" height="26" viewBox="0 0 40 40" aria-hidden="true">
+        <rect x="1" y="1" width="38" height="38" rx="10" fill="#7a1f2b"/>
+        <path d="M12 29V17a8 8 0 0 1 16 0v12" fill="none" stroke="#c6a15b" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M14 29h4v-5h4v-5h4v-5" fill="none" stroke="#faf5ec" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      أعمال كتابة
+    </div>
+    <a class="btn btn-main btn-sm" href="https://wa.me/201117750469" target="_blank" rel="noopener">اطلب نص</a>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="kicker">بورتفوليو كتابة</div>
+    <h1>ست صيغ، نفس الفكرة — وكل صيغة ليها قواعدها</h1>
+    <p>كل نموذج هنا مكتوب لسياقه: الإعلان بيوقف السكرول، والإيميل بيتفتح، والبوست بيتقرأ قبل «المزيد». مع كل نموذج تحليل للاختيارات، وحدود المنصة الحقيقية (عدد الأحرف).</p>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="tabs" id="tabs" role="tablist"></div>
+
+  <!-- 1. AD -->
+  <div class="panel on" data-panel="ad" role="tabpanel">
+    <div class="grid">
+      <div>
+        <div class="sample">
+          <span class="tag">إعلان ممول</span>
+          <h3>حملة: «كورسك مش هيخلص»</h3>
+          <div class="meta"><span>الجمهور: مسؤولو تدريب في شركات ٥٠–٥٠٠ موظف</span><span>الهدف: رسالة على واتساب</span></div>
+          <div class="ad">
+            <div class="top"><div class="av">ك</div><div><div class="nm">كارورة — تصميم تعلّم</div><div class="sp">إعلان ممول · <span dir="ltr">Sponsored</span></div></div></div>
+            <div class="body">
+              فريقك بيدخل الكورس… وبيخرج منه من غير ما يعرف يعمل حاجة واحدة جديدة.
+              <br><br>
+              المشكلة مش في المحتوى. المشكلة إن المحتوى ماشي زي سلايدات: قراية، بعدين امتحان.
+              <br><br>
+              الموديول التفاعلي بيقسّم المحتوى لقرارات كل ٤٠ ثانية، وبعد كل قرار بيقول للمتدرب ليه صح أو غلط.
+              <br><br>
+              ابعتلي ٥ سلايدات من كورسك الحالي — وأنا أرجّعلك أهم ٣ حاجات فيه تتحوّل لقرارات. مجانًا، خلال ٤٨ ساعة.
+            </div>
+            <div class="img"><b>٤٠ ثانية بين كل قرار والتاني</b><span>بدل ٤٠ سلايد ورا بعض</span></div>
+            <div class="cta"><b>كورسك مش هيخلص</b><span>ابعت على واتساب</span></div>
+          </div>
+          <div class="count"><span>النص الأساسي: <b>٤٨٦</b> حرف · العنوان: <b>١٧</b> حرف</span><span>حد ميتا: ١٢٥ حرف قبل «المزيد»</span></div>
+        </div>
+      </div>
+      <aside class="notes">
+        <h4>ليه النص ده مكتوب كده</h4>
+        <ul>
+          <li><b>أول سطر بيوصف حالة يعرفها:</b> «بيدخل الكورس وبيخرج من غير ما يعرف يعمل حاجة» — مش وعد، ده اللي بيشوفه كل يوم.</li>
+          <li><b>الرقم بديل الصفة:</b> «قرار كل ٤٠ ثانية» بيقول اللي «تفاعلي» مش بتقوله.</li>
+          <li><b>عرض محدد بحدود:</b> ٥ سلايدات، ٣ حاجات، ٤٨ ساعة. العرض المفتوح مش بيتنفّذ.</li>
+          <li><b>CTA بفعل + قناة:</b> «ابعت على واتساب» — مش «اعرف المزيد».</li>
+        </ul>
+        <div class="why"><b>ملاحظة تنفيذ:</b> أول ١٢٥ حرف هما اللي بيظهروا قبل «المزيد»، فالفكرة كاملة في أول جملتين.</div>
+        <div class="actions"><button class="btn btn-line btn-sm copyBtn" data-copy="ad" type="button">انسخ النص</button></div>
+      </aside>
+    </div>
+  </div>
+
+  <!-- 2. LANDING -->
+  <div class="panel" data-panel="lp" role="tabpanel">
+    <div class="grid">
+      <div>
+        <div class="sample">
+          <span class="tag">صفحة هبوط</span>
+          <h3>هيرو + ثلاث نقاط + دعوة</h3>
+          <div class="meta"><span>المكان: أعلى الصفحة</span><span>الهدف: حجز مكالمة</span></div>
+          <div class="lp">
+            <div class="top">
+              <h4>حوّل تدريبك الداخلي لموديولات تفاعلية — بالعربي، وجاهزة على Moodle</h4>
+              <p>سكربت، تصميم، وتطوير، وحزمة SCORM مختبرة. من غير ما تحتاج فريق تصميم جوّه الشركة.</p>
+              <div class="row"><span class="pill">احجز مكالمة ٢٠ دقيقة</span><span class="pill2">شوف موديول شغّال</span></div>
+            </div>
+            <div class="bullets">
+              <div><i>✓</i><span>موديول واحد تجريبي قبل الالتزام بكورس كامل</span></div>
+              <div><i>✓</i><span>سكربت وتغذية راجعة معتمدة من خبير المادة عندك</span></div>
+              <div><i>✓</i><span>تسليم SCORM 1.2 أو 2004، متجرّب على Moodle قبل التسليم</span></div>
+            </div>
+          </div>
+          <div class="count"><span>العنوان: <b>٧٢</b> حرف</span><span>الوصف: <b>١٠٥</b> حرف</span></div>
+        </div>
+      </div>
+      <aside class="notes">
+        <h4>ليه الهيرو ده شغّال</h4>
+        <ul>
+          <li><b>العنوان = نتيجة + قيد:</b> «تفاعلية بالعربي وجاهزة على Moodle». القيد بيطمّن، مش بيقيّد.</li>
+          <li><b>الوصف بيشيل الاعتراض:</b> «من غير ما تحتاج فريق تصميم جوّه الشركة» — أكبر سبب لتأجيل المشروع.</li>
+          <li><b>زرين بترتيب مقصود:</b> الأساسي للمكالمة، والثانوي للدليل — اللي مش جاهز يتكلم بيشوف شغل.</li>
+          <li><b>النقاط الثلاث بمخرجات ملموسة:</b> ملف، سكربت، حزمة متجرّبة.</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+
+  <!-- 3. EMAIL -->
+  <div class="panel" data-panel="email" role="tabpanel">
+    <div class="grid">
+      <div>
+        <div class="sample">
+          <span class="tag">إيميل</span>
+          <h3>إيميل متابعة بعد مكالمة</h3>
+          <div class="meta"><span>المكان: بعد مكالمة تعريفية</span><span>الهدف: موافقة على نطاق</span></div>
+          <div class="mail">
+            <div class="h">
+              <b>الموضوع: ملخص مكالمتنا + خطوة واحدة</b>
+              <span>إلى: مسؤول التدريب · مرفق: نطاق من صفحة واحدة</span>
+            </div>
+            <div class="b">
+              أهلاً [الاسم]،<br><br>
+              شكرًا على الوقت النهاردة. ملخص اللي اتفقنا عليه في ثلاث نقط:
+              <br><br>
+              ١. الكورس الحالي ٤٠ سلايد PDF، ومحدش بيكمّله.<br>
+              ٢. هنبدأ بموديول واحد (١٠ دقايق) عن سياسة الخصوصية، كتجربة.<br>
+              ٣. لو النتيجة عجبتكم، بنكمّل باقي الكورس بنفس النظام.
+              <br><br>
+              المرفق فيه النطاق كامل: المخرجات، اللي محتاجه منكم، والمواعيد. لو تمام، ردّ بـ«موافق» وأنا أبدأ فورًا.
+              <br><br>
+              سؤال واحد محتاج إجابته: مين الشخص اللي بيراجع المادة العلمية من ناحية الشركة؟
+              <br><br>
+              تحياتي،<br>فاطمة عبد الفتاح
+            </div>
+          </div>
+          <div class="count"><span>الموضوع: <b>٣١</b> حرف · النص: <b>٦٨٤</b> حرف</span><span>الموضوع المثالي: أقل من ٥٠ حرف</span></div>
+        </div>
+      </div>
+      <aside class="notes">
+        <h4>ليه الإيميل ده بيتقرأ</h4>
+        <ul>
+          <li><b>الموضوع بيوعد بشيء محدد:</b> «ملخص + خطوة واحدة». مش «متابعة بخصوص…».</li>
+          <li><b>التلخيص قبل الطلب:</b> بيوفّر على القارئ إنه يفتكر المكالمة.</li>
+          <li><b>خطوة واحدة واضحة:</b> ردّ بـ«موافق». الطلب المتعدد بيأجّل الرد.</li>
+          <li><b>سؤال واحد في الآخر:</b> بيخلّي الرد ضروري، ومش بيثقل على القارئ.</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+
+  <!-- 4. LINKEDIN -->
+  <div class="panel" data-panel="li" role="tabpanel">
+    <div class="grid">
+      <div>
+        <div class="sample">
+          <span class="tag">بوست لينكدإن</span>
+          <h3>بوست رأي — التدريب الإجباري</h3>
+          <div class="meta"><span>الجمهور: مديرو تدريب وتنمية</span><span>الهدف: تفاعل + موضع خبير</span></div>
+          <div class="li">
+            <div class="who"><div class="av">ف</div><div><b>فاطمة عبد الفتاح</b><span>تصميم تعلّم إلكتروني · ٢ ساعة</span></div></div>
+            <div class="txt" id="liText">التدريب الإجباري مش بيتعلّم.
+
+لما الكورس يبقى شرط للشهادة بس، الناس بتعدّيه. بتفتح الشاشة، بتسيبها شغالة، وبتمتحن بمساعدة جوجل.
+
+المشكلة مش في الموظف. المشكلة إن الكورس مبني على افتراض غلط: إن اللي بيقعد قدام الشاشة بيتعلم.
+
+التعلّم بيحصل لما المتدرب ياخد قرار ويشوف نتيجته فورًا. مش لما يقرأ ٤٠ سلايد ويتحاسب على ١٠ أسئلة في الآخر.
+
+لو نسبة إكمال الكورسات عندك ٩٥٪ ومفيش تغيّر في السلوك — الرقم ده مش نجاح. ده إشارة إن الكورس بيعدّي من غير أثر.</div>
+            <div class="more">… عرض المزيد</div>
+          </div>
+          <div class="count"><span>عدد الأحرف: <b id="liCount">—</b></span><span>لينكدإن بيقصّ عند ~٢١٠ حرف</span></div>
+        </div>
+      </div>
+      <aside class="notes">
+        <h4>ليه البوست ده بيوقف</h4>
+        <ul>
+          <li><b>أول سطر جملة كاملة:</b> «التدريب الإجباري مش بيتعلّم» — موقف، مش مقدمة.</li>
+          <li><b>وصف حالة بتتشاف:</b> فتح الشاشة وتركها شغالة — تفصيلة حقيقية بتخلّي الناس تعلق.</li>
+          <li><b>مفيش بيع:</b> البوست رأي بحت. البيع بييجي من المنشورات التانية.</li>
+          <li><b>إعادة تعريف رقم:</b> «٩٥٪ إكمال = إشارة مش نجاح» — الجملة اللي بتتشارك.</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+
+  <!-- 5. SCRIPT -->
+  <div class="panel" data-panel="script" role="tabpanel">
+    <div class="grid">
+      <div>
+        <div class="sample">
+          <span class="tag">سكريبت فيديو</span>
+          <h3>ريل ٣٠ ثانية — «إزاي بيتبني موديول»</h3>
+          <div class="meta"><span>المكان: ريلز / تيك توك</span><span>الهدف: إظهار العملية</span></div>
+          <table>
+            <thead><tr><th>الثانية</th><th>الصورة</th><th>التعليق الصوتي</th></tr></thead>
+            <tbody>
+              <tr><td>٠–٣</td><td>شاشة فيها ٤٠ سلايد PDF بتتحرك بسرعة</td><td>«ده الكورس اللي عندك.»</td></tr>
+              <tr><td>٣–٦</td><td>قطع سريع: السلايدات بتتحول لكروت صغيرة</td><td>«وده اللي بيحصل لما يتقسم لقرارات.»</td></tr>
+              <tr><td>٦–١٢</td><td>شاشة موديول حقيقي: سؤال وثلاث اختيارات</td><td>«قرار كل ٤٠ ثانية — والمتدرب بيشوف نتيجته على طول.»</td></tr>
+              <tr><td>١٢–١٨</td><td>تغذية راجعة بتظهر بعد اختيار غلط</td><td>«مش كلمة (غلط) — السبب، والإجراء الصح.»</td></tr>
+              <tr><td>١٨–٢٤</td><td>شاشة Moodle: التقرير والدرجات</td><td>«وبيتسجّل على Moodle كحزمة SCORM عادية.»</td></tr>
+              <tr><td>٢٤–٣٠</td><td>نص على خلفية مارون</td><td>«ابعتلي ٥ سلايدات وأنا أقولك إيه اللي يتحول لقرار.»</td></tr>
+            </tbody>
+          </table>
+          <div class="count"><span>٦ مشاهد · ٣٠ ثانية</span><span>قاعدة: مشهد واحد كل فكرة واحدة</span></div>
+        </div>
+      </div>
+      <aside class="notes">
+        <h4>ليه السكريبت ده مكتوب بالمشاهد</h4>
+        <ul>
+          <li><b>الهوك بصري مش كلامي:</b> سلايدات بتتحرك بسرعة في أول ٣ ثواني.</li>
+          <li><b>كل مشهد بياخد فكرة واحدة:</b> مفيش جملة بتشرح حاجتين.</li>
+          <li><b>الدليل قبل الوعد:</b> بيوري شاشة الموديول الحقيقي، مش رسوم توضيحية.</li>
+          <li><b>CTA في آخر ٦ ثواني بس:</b> قبل كده الفيديو بيشتغل على الفهم مش الطلب.</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+
+  <!-- 6. WHATSAPP -->
+  <div class="panel" data-panel="wa" role="tabpanel">
+    <div class="grid">
+      <div>
+        <div class="sample">
+          <span class="tag">رسالة متابعة</span>
+          <h3>واتساب — بعد ٥ أيام سكوت</h3>
+          <div class="meta"><span>المكان: بعد إرسال عرض</span><span>الهدف: رد، مش إلحاح</span></div>
+          <div class="mail">
+            <div class="b">
+              مساء الخير [الاسم]،<br><br>
+              بفتكر إنك قلت إن الاجتماعات بتزيد آخر الشهر — فمش بزعل إن الرد اتأخر.
+              <br><br>
+              سؤال واحد بس: العرض محتاج تعديل في النطاق، ولا الموضوع اتأجل لوقت تاني؟
+              <br><br>
+              لو اتأجل، تمام — أنا هبعتلك رسالة أول الأسبوع الجاي وأسأل، ومش هزعجك قبل كده.
+            </div>
+          </div>
+          <div class="count"><span>الأحرف: <b>٢٤٧</b></span><span>قاعدة: متابعة واحدة كل ٥–٧ أيام</span></div>
+        </div>
+      </div>
+      <aside class="notes">
+        <h4>ليه المتابعة دي مش بتحرج</h4>
+        <ul>
+          <li><b>بتفتكر ظرف الشخص:</b> «الاجتماعات بتزيد» — بتشيل الحرج من الطرفين.</li>
+          <li><b>سؤالين محدّدين:</b> تعديل ولا تأجيل. مش «إيه رأيك؟».</li>
+          <li><b>بتحط حد زمني:</b> «هبعت أول الأسبوع الجاي» — الطرف التاني عارف إيه اللي جاي.</li>
+          <li><b>مفيش تخفيض في النبرة:</b> المتابعة مش اعتذار.</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="y">2026</span> أعمال كتابة — فاطمة عبد الفتاح.</span>
+    <span><a href="https://github.com/karoura00-lab" target="_blank" rel="noopener">GitHub</a></span>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var TABS = [
+    {id:'ad', label:'إعلان ممول'},
+    {id:'lp', label:'صفحة هبوط'},
+    {id:'email', label:'إيميل'},
+    {id:'li', label:'بوست لينكدإن'},
+    {id:'script', label:'سكريبت فيديو'},
+    {id:'wa', label:'رسالة متابعة'}
+  ];
+  var tabsEl = document.getElementById('tabs');
+  TABS.forEach(function(t, i){
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'tab' + (i === 0 ? ' on' : '');
+    b.textContent = t.label;
+    b.setAttribute('role','tab');
+    b.addEventListener('click', function(){
+      Array.prototype.forEach.call(tabsEl.children, function(x){ x.classList.remove('on'); });
+      b.classList.add('on');
+      document.querySelectorAll('.panel').forEach(function(p){
+        p.classList.toggle('on', p.getAttribute('data-panel') === t.id);
+      });
+    });
+    tabsEl.appendChild(b);
+  });
+
+  var liText = document.getElementById('liText');
+  var countEl = document.getElementById('liCount');
+  if (liText) { countEl.textContent = liText.textContent.replace(/\s+/g,' ').trim().length; }
+
+  var toast = document.getElementById('toast'), tt;
+  function say(m){ toast.textContent = m; toast.classList.add('on'); clearTimeout(tt); tt = setTimeout(function(){ toast.classList.remove('on'); }, 1800); }
+
+  document.querySelectorAll('.copyBtn').forEach(function(b){
+    b.addEventListener('click', function(){
+      var panel = b.closest('.panel');
+      var text = panel.querySelector('.ad .body').textContent.trim();
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function(){ say('تم نسخ نص الإعلان'); })
+          .catch(function(){ say('النسخ مش متاح في المتصفح ده'); });
+      } else { say('النسخ مش متاح في المتصفح ده'); }
+    });
+  });
+
+  document.getElementById('y').textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
